@@ -314,3 +314,40 @@ Book one or more itineraries
         }
       ]
     }
+
+## 7. Cancel Booked Itineraries
+
+### Description
+
+Cancel 1 or more booked itineraries
+
+### URL
+
+    POST /api/v1/itineraries/cancel
+
+### Request
+
+**Include the following Parameters in the url**	
+
+* bookingcancellation_request _array_ of itinerary ids
+
+**Example**
+
+{
+  "bookingcancellation_request": [
+    {
+      "itinerary_id": "3"
+    },
+    {
+      "itinerary_id": "4"
+    }
+  ]
+}
+
+### Results
+
+* cancellation_results _array_ Array of results for each requested cancellation
+* trip_id _int_
+* itinerary_id _int_
+* success _boolean_
+* confirmation_id _text_ This is the same as the booking confirmation.
