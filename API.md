@@ -668,7 +668,7 @@ Retrieve the global boundary for the system.
 
 ### Results
 
-*a _GeoJSON_ representation of the global bounary
+* _GeoJSON_ representation of the global bounary
 
 **Example**
    
