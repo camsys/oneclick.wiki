@@ -157,6 +157,7 @@ Returns a json array of trip purposes and optionally one is specified as the def
 * sort_order _int_ Indicates order that the purposes should be shown.  
 
 **Example**
+
     {
       "trip_purposes": [
         {
