@@ -121,7 +121,7 @@ Returns a list of named locations whose names match the supplied search term.  T
 
 **Success**
 
-* an array of locations, with the name attribute containing the POI name, and scope indicating global or user-defined.
-* resultsPerPage: int,
-* page: int,
-* recordcount: int (count of all records matching criteria)
+* an _array_ of locations, with the name attribute containing the POI name, and scope indicating global or user-defined.
+* resultsPerPage _int_
+* page _int_
+* recordcount _int_ (count of all records matching criteria)
