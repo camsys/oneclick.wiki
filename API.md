@@ -53,12 +53,12 @@ Establishes user identity for further interaction with the system.
 
 ### Results
 
-****Success
+**Success**
 
 Email address and an authentication token.  The Authentication token must be passed in all future API requests.
 
     {"email":"dedwards@camsys.com","authentication_token":"vEUuxxx5zH9Z1wgZQ7PU"}
 
-****Failure
+**Failure**
 
 An error message.
