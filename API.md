@@ -478,7 +478,7 @@ Return the status of a Trip.
       }
     }
 
-## 11. Trip Status From Trip ID
+## 11. Trip Status From ID
 
 ### Description
 
@@ -556,7 +556,7 @@ Return the status of a Trip.
 * description _string_ Expanded version of the status
 * trip _trip object_ a full trip object including 
 
-## 13. Trip Details From Id
+## 13. Trip Details From ID
 
 ### Description
 
@@ -590,41 +590,7 @@ Return the status of a Trip.
 * description _string_ Expanded version of the status
 * trip _trip object_ a full trip object including 
 
-## 14. Trip Details From Id
-
-### Description
-
-Return the status of a Trip.
-
-### URL
-
-    GET api/v1/trips/<id>/details
-
-### Request
-
-**Include the following Parameters in the request**	
-
-* id _int_ Internal Trip Id
-
-**Example**
-
-    GET api/v1/trips/3/details
-
-### Results
-
-* trip_token _string_
-* trip_id _int_
-* code _string_ Status of the trip
-
-    Codes
-    * BOOKED Trip is booked
-    * PLANNED Trip has been saved but not booked (only used for non-bookable trips)
-    * STARTED Trip started but neither booked or planned/saved
-
-* description _string_ Expanded version of the status
-* trip _trip object_ a full trip object including 
-
-## 15. Get Characteristics 
+## 14. Get Characteristics 
 
 ### Description
 
@@ -665,7 +631,7 @@ Get a list of the global characteristics questions.
         ]
      }
 
-## 16. Get Accommodations
+## 15. Get Accommodations
 
 ### Description
 
@@ -706,7 +672,7 @@ Get a list of the global accommodations questions.
         ]
      }
 
-## 17. Point With Coverage Area
+## 16. Point With Coverage Area
 
 ### Description
 
@@ -732,7 +698,7 @@ The point lies within the global boundary.
 
 The point lies outside the global boundary.
 
-## 18. Get the Global Boundary
+## 17. Get the Global Boundary
 
 ### Description
 
