@@ -230,3 +230,62 @@ Retrieves a list of itineraries in presentation order.
 * legs _array_ the indidivual trip legs.  E.g., 1) walk to the bus, 2) take bus #12, 3) walk to destination.
 * pre-booking questions {code, options, question} For bookable itineraries, defines additional questions that need to be answered by the traveler.
 * trip_token _string_ (Optionally, one can be specified in the call)
+
+## 6. Book Itineraries
+
+### Description
+
+Book one or more itineraries
+
+### URL
+
+    POST /api/v1/itineraries/book
+
+### Request
+
+**Include the following Parameters in the request**	
+
+* itinerary_id _int_
+* assistant _boolean_ (optional) Are you traveling with a certified assistant?
+* children _int_ (optional) How many children are traveling with you?
+* companions _int_ (optional) How many companions are traveling with you?
+* other_passengers _int_ (optional) How many other passengers are traveling with you?
+* comments _string_ (optional) Leave comments for the driver.
+
+**Example**
+
+    {
+      "booking_request": [
+        {
+          "itinerary_id": "3",
+          "assistant": true,
+          "children": 1,
+          "companions": 1,
+          "note": "Honk twice.",
+        },
+        {
+          "itinerary_id": "4",
+          "assistant": true,
+          "other_passengers": 3,
+          "note": "I'm in door #3.",
+        }   
+      ]
+    }
+
+### Results
+
+* booking_results _array_ array of itinerary booking results
+
+(each element in the booking_results array contains the following:)
+
+* trip_id _int_ 
+* itinerary_id _int_
+* booked _boolean_ True: Trip booked, False: Trip failed to book
+* confirmation_id _text_ Give this number to the traveler, this is their trip confirmation number.
+* wait_start _ISO8601 datetime_ Start of estimated pickup window.
+* wait_end _ISO8601 datetime_ End of estimated pickup window.
+* arrival _ISO8601 datetime_ Estimated arrival time.
+* message _string_ Used when the trip fails to book
+* negotiated_duration _float_ Estimated total trip duration in minutes.
+
+**Example**
