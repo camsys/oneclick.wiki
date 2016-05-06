@@ -15,5 +15,12 @@ Example:
 If these headers are not provided, then it is assumed that a guest users is making the request.
 
 
+## Places & POIs
+
+The Google Place format is used to represent all places.
+
+Relevant section of the API document is here: [https://developers.google.com/places/webservice/details#PlaceDetailsResults](https://developers.google.com/places/webservice/details#PlaceDetailsResults)
+
+
 
 
