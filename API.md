@@ -41,7 +41,7 @@ Establishes user identity for further interaction with the system.
 * email 
 * password
 
-### Example
+**Example**
 
     {
       "session": 
