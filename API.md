@@ -170,5 +170,5 @@ Returns a json array of trip purposes and optionally one is specified as the def
           "sort_order": 2
         }
       ],
-    "default_trip_purpose": "Other"
+      "default_trip_purpose": "Other"
     }
