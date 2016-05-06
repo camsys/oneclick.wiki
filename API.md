@@ -2,7 +2,7 @@
 
 ## Format of URL
 
-<base_url>/api/v1/<object>/<method>
+    <base_url>/api/v1/<object>/<method>
 
 ## Authentication
 
