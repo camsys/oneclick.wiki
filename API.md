@@ -468,7 +468,8 @@ Return the status of a Trip.
 * description _string_ Expanded version of the status
 
 **Example**
-    {
+    
+{
       "trip_status_report": {
         "trip_token": "abc123",
         "trip_id": 2,
