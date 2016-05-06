@@ -540,7 +540,7 @@ Return the status of a Trip.
 
 **Example**
 
-   GET api/v1/trips/details_from_token?trip_token=1234
+    GET api/v1/trips/details_from_token?trip_token=1234
 
 ### Results
 
@@ -574,7 +574,7 @@ Return the status of a Trip.
 
 **Example**
 
-   GET api/v1/trips/3/details
+    GET api/v1/trips/3/details
 
 ### Results
 
