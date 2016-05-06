@@ -12,7 +12,7 @@ Example:
 
     --header "X-User-Email: dedwards@camsys.com" --header "X-User-Token: vEUuxxx5zH9Z1wgZQ7PU"
 
-If these headers are not provided, then it is assumed that a guest users is making the request and appropriate privliges will be enforced.
+If these headers are not provided, then it is assumed that a guest users is making the request.
 
 
 
