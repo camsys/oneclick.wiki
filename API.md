@@ -590,7 +590,7 @@ Return the status of a Trip.
 * description _string_ Expanded version of the status
 * trip _trip object_ a full trip object including 
 
-## 13. Trip Details From Id
+## 14. Trip Details From Id
 
 ### Description
 
@@ -624,7 +624,7 @@ Return the status of a Trip.
 * description _string_ Expanded version of the status
 * trip _trip object_ a full trip object including 
 
-## 14. Point With Coverage Area
+## 15. Point With Coverage Area
 
 ### Description
 
@@ -650,7 +650,7 @@ The point lies within the global boundary.
 
 The point lies outside the global boundary.
 
-## 15. Get the Global Boundary
+## 16. Get the Global Boundary
 
 ### Description
 
