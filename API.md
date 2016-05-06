@@ -638,8 +638,7 @@ Does a given point (lat,lng) reside within the global coverage area.
 
 **Include the following Parameters in the request**	
 
-* geometry _Google Place_ Send a Google Place object.
-
+* geometry _Google Place_ 
 ### Results
 
 **True**
