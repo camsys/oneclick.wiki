@@ -390,3 +390,46 @@ Save itineraries to My Trips
 **Failure**
 
 Error Message
+
+## 9. Email Trips
+
+### Description
+
+Send trip emails to the traveler.
+
+### URL
+
+    POST /api/v1/itineraries/email
+
+### Request
+
+**Include the following Parameters in the request**	
+
+* email_itineraries _array_ Array of trips to email each contains email address and trip id.
+* email_address _string_ email address
+* trip_id _int_ 
+
+**Example**
+
+    {
+      "email_itineraries": [
+        {
+          "email_address": "dbenoff@camsys.com",
+          "itineraries": [
+            {
+              trip_id:"1",
+            }
+          ]
+        }
+      ]
+    }
+
+### Results
+
+**Success**
+
+200
+
+**Failure**
+
+Error Message
