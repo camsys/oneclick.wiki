@@ -628,7 +628,7 @@ Return the status of a Trip.
 
 ### Description
 
-Get a list of the global characteristics.
+Get a list of the global characteristics questions.
 
 ### URL
 
@@ -660,6 +660,47 @@ Get a list of the global characteristics.
           {
             "text":"Are you eligible for ADA paratransit?",
             "code":"ada_eligible",
+            "type":"bool"
+          }
+        ]
+     }
+
+## 16. Get Accommodations
+
+### Description
+
+Get a list of the global accommodations questions.
+
+### URL
+
+    GET api/v1/accommodations/list
+
+### Request
+
+**Example**
+
+    GET http://oneclick-pa.herokuapp.com/api/v1/accommodations/list
+
+### Results
+
+* accommodations_questions _array_ an array of characteristics questions and potential answers
+* text _string_ Question Text
+* code _string_ Unique code for this question
+* type _string_ What type of question is this? Bool, Date, or Integer
+
+**Example**
+
+    {
+      "accommodations_questions":
+        [
+          {
+            "text":"Do you need a vehicle that has space for a folding wheelchair?",
+            "code":"folding_wheelchair",
+            "type":"bool"
+          },
+          {
+            "text":"Do you need assistance entering the vehicle?",
+            "code":"requires_assistance",
             "type":"bool"
           }
         ]
