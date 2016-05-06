@@ -81,7 +81,7 @@ Logout a user.  (Invalidate the authentication token.)
 
 **Example**
 
-{"user_token":"dt8bjR77UV3sP1u7S6U-"}
+    {"user_token":"dt8bjR77UV3sP1u7S6U-"}
 
 ### Results
 
