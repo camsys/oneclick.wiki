@@ -624,7 +624,48 @@ Return the status of a Trip.
 * description _string_ Expanded version of the status
 * trip _trip object_ a full trip object including 
 
-## 15. Point With Coverage Area
+## 15. Get Characteristics 
+
+### Description
+
+Get a list of the global characteristics.
+
+### URL
+
+    GET api/v1/characteristics/list
+
+### Request
+
+**Example**
+
+    GET http://oneclick-pa.herokuapp.com/api/v1/characteristics/list
+
+### Results
+
+* characteristics_questions _array_ an array of characteristics questions and potential answers
+* text _string_ Question Text
+* code _string_ Unique code for this question
+* type _string_ What type of question is this? Bool, Date, or Integer
+
+**Example**
+
+    {
+      "characteristics_questions":
+        [
+          {
+            "text":"Do you have a permanent or temporary disability?",
+            "code":"disabled",
+            "type":"bool"
+          },
+          {
+            "text":"Are you eligible for ADA paratransit?",
+            "code":"ada_eligible",
+            "type":"bool"
+          }
+        ]
+     }
+
+## 17. Point With Coverage Area
 
 ### Description
 
@@ -650,7 +691,7 @@ The point lies within the global boundary.
 
 The point lies outside the global boundary.
 
-## 16. Get the Global Boundary
+## 18. Get the Global Boundary
 
 ### Description
 
