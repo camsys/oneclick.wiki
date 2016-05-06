@@ -469,7 +469,7 @@ Return the status of a Trip.
 
 **Example**
     
-{
+    {
       "trip_status_report": {
         "trip_token": "abc123",
         "trip_id": 2,
