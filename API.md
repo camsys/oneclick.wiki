@@ -229,4 +229,4 @@ Retrieves a list of itineraries in presentation order.
 * segment_index indicates which segment of the itinerary request the itinerary is related to.
 * legs _array_ the indidivual trip legs.  E.g., 1) walk to the bus, 2) take bus #12, 3) walk to destination.
 * pre-booking questions {code, options, question} For bookable itineraries, defines additional questions that need to be answered by the traveler.
-*trip_token _string_ (Optionally, one can be specified in the call)
+* trip_token _string_ (Optionally, one can be specified in the call)
