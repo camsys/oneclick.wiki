@@ -589,3 +589,63 @@ Return the status of a Trip.
 
 * description _string_ Expanded version of the status
 * trip _trip object_ a full trip object including 
+
+## 13. Trip Details From Id
+
+### Description
+
+Return the status of a Trip.
+
+### URL
+
+    GET api/v1/trips/<id>/details
+
+### Request
+
+**Include the following Parameters in the request**	
+
+* id _int_ Internal Trip Id
+
+**Example**
+
+    GET api/v1/trips/3/details
+
+### Results
+
+* trip_token _string_
+* trip_id _int_
+* code _string_ Status of the trip
+
+    Codes
+    * BOOKED Trip is booked
+    * PLANNED Trip has been saved but not booked (only used for non-bookable trips)
+    * STARTED Trip started but neither booked or planned/saved
+
+* description _string_ Expanded version of the status
+* trip _trip object_ a full trip object including 
+
+## 14. Point With Coverage Area
+
+### Description
+
+Does a given point (lat,lng) reside within the global coverage area.
+
+### URL
+
+    POST /api/v1/places/within_area
+
+### Request
+
+**Include the following Parameters in the request**	
+
+* geometry _Google Place_ Send a Google Place object.
+
+### Results
+
+**True**
+
+The point lies within the global boundary.
+
+**False**
+
+The point lies outside the global boundary.
