@@ -333,16 +333,16 @@ Cancel 1 or more booked itineraries
 
 **Example**
 
-{
-  "bookingcancellation_request": [
     {
-      "itinerary_id": "3"
-    },
-    {
-      "itinerary_id": "4"
+      "bookingcancellation_request": [
+        {
+          "itinerary_id": "3"
+        },
+        {
+          "itinerary_id": "4"
+        }   
+      ]
     }
-  ]
-}
 
 ### Results
 
