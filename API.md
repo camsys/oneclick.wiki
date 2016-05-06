@@ -105,7 +105,7 @@ Returns a list of named locations whose names match the supplied search term.  T
 
 ### Request
 
-**Include the following Parameters**	
+**Include the following Parameters in the url**	
 
 * search_string _string_
 * maxresults _int_
@@ -125,3 +125,50 @@ Returns a list of named locations whose names match the supplied search term.  T
 * resultsPerPage _int_
 * page _int_
 * recordcount _int_ (count of all records matching criteria)
+
+## 4. Get Trip Purposes
+
+### Description
+
+Description: Retrieves a list of trip purposes in presentation order.  The server may silently filter the list based on the user identity.  ‘Selected’ flag is set to true for the purpose that the server has deemed to be most appropriate based on the destination parameter posted.
+
+This service is needed for 1-Click/Ecolane integration in Pennsylvania. 
+
+### URL
+
+    POST /api/v1/trip_purposes/list 
+
+### Request
+
+There are two ways to request this.  
+
+**As a logged-in user, no parameters are needed except for the user's login credentials**	
+
+**As a guest user, pass the following parameter in the header**	
+
+* geometry _google_place_ This location will be used to filter the list of trip purposes
+
+### Results
+
+Returns a json array of trip purposes and optionally one is specified as the default trip purpose.
+
+* name _string_ Display name of the trip purpose
+* code _string_ Identifier of the trip purpose
+* sort_order _int_ Indicates order that the purposes should be shown.  
+
+**Example**
+    {
+      "trip_purposes": [
+        {
+          "name": "Medical Appointment",
+          "code": "Medical",
+          "sort_order": 1
+        },
+        {
+          "name": "Other",
+          "code": "Other",
+          "sort_order": 2
+        }
+      ],
+    "default_trip_purpose": "Other"
+    }
