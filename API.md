@@ -30,7 +30,7 @@ Relevant section of the API document is here: [https://developers.google.com/pla
 
 Establishes user identity for further interaction with the system.  
 
-### Call
+### URL
     
     POST /api/v1/sign_in 
 
@@ -62,3 +62,33 @@ Email address and an authentication token.  The Authentication token must be pas
 **Failure**
 
 An error message.
+
+## 2. Sign Out
+
+### Description 
+
+Logout a user.  (Invalidate the authentication token.)
+
+### URL
+
+    POST api/v1/sign_out
+
+### Request
+
+**Include the following Parameters**	
+
+* user_token
+
+**Example**
+
+{"user_token":"dt8bjR77UV3sP1u7S6U-"}
+
+### Results
+
+**Success**
+
+True
+
+**Failure**
+
+False
