@@ -289,3 +289,28 @@ Book one or more itineraries
 * negotiated_duration _float_ Estimated total trip duration in minutes.
 
 **Example**
+
+    {
+      "booking_results": [
+        {
+          "trip_id": "2",
+          "itinerary_id": "1",
+          "booked": true,
+          "confirmation": "12345",
+          "wait_start": "ISO8601 Time",
+          "wait_end": "ISO8601 TIME",
+          "arrival": "ISO8601 Time",
+          "message": "Optional Message"
+        },
+        {
+          "trip_id": "2",
+          "itinerary_id": "2",
+          "booked": true,
+          "confirmation": “12346”, 
+          "wait_start": "ISO8601 Time",
+          "wait_end": "ISO8601 TIME",
+          "arrival": "ISO8601 Time",
+          "message": "Optional Message"
+        }
+      ]
+    }
