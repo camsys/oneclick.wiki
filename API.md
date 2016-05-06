@@ -477,3 +477,115 @@ Return the status of a Trip.
         "description": "Trip is started but not planned."
       }
     }
+
+## 11. Trip Status From Trip ID
+
+### Description
+
+Return the status of a Trip.
+
+### URL
+
+    GET api/v1/trips/<id>/status
+
+### Request
+
+**Include the following Parameters in the request**	
+
+* id _int_ Internal Trip Id
+
+**Example**
+
+   GET api/v1/trips/3/status
+
+### Results
+
+* trip_token _string_
+* trip_id _int_
+* code _string_ Status of the trip
+
+    Codes
+    * BOOKED Trip is booked
+    * PLANNED Trip has been saved but not booked (only used for non-bookable trips)
+    * STARTED Trip started but neither booked or planned/saved
+
+* description _string_ Expanded version of the status
+
+**Example**
+    
+    {
+      "trip_status_report": {
+        "trip_token": "abc123",
+        "trip_id": 2,
+        "code": STARTED,
+        "description": "Trip is started but not planned."
+      }
+    }
+
+## 12. Trip Details From Token
+
+### Description
+
+Return the status of a Trip.
+
+### URL
+
+    GET api/v1/trips/status_from_token
+
+### Request
+
+**Include the following Parameters in the request**	
+
+* trip_token _string_ 
+
+**Example**
+
+   GET api/v1/trips/details_from_token?trip_token=1234
+
+### Results
+
+* trip_token _string_
+* trip_id _int_
+* code _string_ Status of the trip
+
+    Codes
+    * BOOKED Trip is booked
+    * PLANNED Trip has been saved but not booked (only used for non-bookable trips)
+    * STARTED Trip started but neither booked or planned/saved
+
+* description _string_ Expanded version of the status
+* trip _trip object_ a full trip object including 
+
+## 13. Trip Details From Id
+
+### Description
+
+Return the status of a Trip.
+
+### URL
+
+    GET api/v1/trips/<id>/details
+
+### Request
+
+**Include the following Parameters in the request**	
+
+* id _int_ Internal Trip Id
+
+**Example**
+
+   GET api/v1/trips/3/details
+
+### Results
+
+* trip_token _string_
+* trip_id _int_
+* code _string_ Status of the trip
+
+    Codes
+    * BOOKED Trip is booked
+    * PLANNED Trip has been saved but not booked (only used for non-bookable trips)
+    * STARTED Trip started but neither booked or planned/saved
+
+* description _string_ Expanded version of the status
+* trip _trip object_ a full trip object including 
