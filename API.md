@@ -22,5 +22,43 @@ The Google Place format is used to represent all places.
 Relevant section of the API document is here: [https://developers.google.com/places/webservice/details#PlaceDetailsResults](https://developers.google.com/places/webservice/details#PlaceDetailsResults)
 
 
+# API Calls
 
+## Sign In
 
+### Description
+
+Establishes user identity for further interaction with the system.  
+
+### Call
+    
+    POST /api/v1/sign_in 
+
+### Request
+
+**Include the following Parameters**	
+
+* email 
+* password
+
+### Example
+
+    {
+      "session": 
+        {
+          "email": "dedwards@camsys.com",
+          "password": "welcome1"
+        }
+    }
+
+### Results
+
+****Success
+
+Email address and an authentication token.  The Authentication token must be passed in all future API requests.
+
+    {"email":"dedwards@camsys.com","authentication_token":"vEUuxxx5zH9Z1wgZQ7PU"}
+
+****Failure
+
+An error message.
