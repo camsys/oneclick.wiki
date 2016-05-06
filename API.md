@@ -639,6 +639,7 @@ Does a given point (lat,lng) reside within the global coverage area.
 **Include the following Parameters in the request**	
 
 * geometry _Google Place_ 
+
 ### Results
 
 **True**
@@ -648,3 +649,31 @@ The point lies within the global boundary.
 **False**
 
 The point lies outside the global boundary.
+
+## 15. Get the Global Boundary
+
+### Description
+
+Retrieve the global boundary for the system.
+
+### URL
+
+    GET /api/v1/places/boundary
+
+### Request
+
+**Example**
+
+    GET http://oneclick-rtd-qa.herokuapp.com/api/v1/places/boundary
+
+### Results
+
+*a _GeoJSON_ representation of the global bounary
+
+**Example**
+   
+    {
+      "type":"MultiPolygon",
+      "coordinates":
+        [[[[-105.02646235099996,39.52183578300003],[-105.02673495599998,39.52182518700005], etc. . .
+    }
