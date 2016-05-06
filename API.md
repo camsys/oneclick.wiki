@@ -173,3 +173,60 @@ Returns a json array of trip purposes and optionally one is specified as the def
       ],
       "default_trip_purpose": "Other"
     }
+
+## 5. Plan (Get Itineraries)
+
+### Description
+
+Retrieves a list of itineraries in presentation order.  
+
+### URL
+
+    POST /api/v1/itineraries/plan
+
+### Request
+
+**Include the following Parameters**	
+
+* trip_purpose _string_
+* trip_token:_string_
+* optimize _string_ (can be ‘TIME’, ‘TRANSFERS’, or ‘WALKING’, Set to ‘TIME’ time to minimize total trip time.  Set to ‘TRANSFERS’ to minimize transfers, or set to ‘WALKING’ to minimize time spent walking.  If not included, ‘TIME’ is assumed.
+* itinerary_requests _array of trip requests_ 
+* segment_index _int_ (starting with 0)
+* start_location _Google Place_
+* end_location: _Google Place_
+* trip_time _ISO8601 DateTime_
+* departure_type _string_ (valid values are ‘arrive’, ‘depart’)
+
+**Example**
+
+    {
+      "trip_purpose": trip_purpose_code,
+      "trip_token": unique_trip_token (optional),
+      "optimize": optimization_code (optional),
+      "itinerary_request": [
+        {
+          "segment_index": 1,
+          "start_location": location element as shown above,
+          "end_location": location element as shown above,
+          "trip_time”: "2015-03-25T19:30:00.000-04:00",
+          "departure_type": "depart"
+        },
+        {
+          "segment_index": 2,
+          "start_location": location element as shown above,
+          "end_location": location element as shown above,
+          "trip_time": "2015-03-25T20:30:00.000-04:00",
+          "departure_type": "depart"
+        }
+      ]
+    }
+
+### Results
+
+* trip_id _integer_
+* trip_token _string_ Optionally, if specified on the call to create the trip.
+* segment_index indicates which segment of the itinerary request the itinerary is related to.
+* legs _array_ the indidivual trip legs.  E.g., 1) walk to the bus, 2) take bus #12, 3) walk to destination.
+* pre-booking questions {code, options, question} For bookable itineraries, defines additional questions that need to be answered by the traveler.
+*trip_token _string_ (Optionally, one can be specified in the call)
