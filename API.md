@@ -190,7 +190,7 @@ Retrieves a list of itineraries in presentation order.
 
 * trip_purpose _string_
 * trip_token:_string_
-* optimize _string_ (can be ‘TIME’, ‘TRANSFERS’, or ‘WALKING’, Set to ‘TIME’ time to minimize total trip time.  Set to ‘TRANSFERS’ to minimize transfers, or set to ‘WALKING’ to minimize time spent walking.  If not included, ‘TIME’ is assumed.
+* optimize _string_ can be ‘TIME’, ‘TRANSFERS’, or ‘WALKING’, Set to ‘TIME’ time to minimize total trip time.  Set to ‘TRANSFERS’ to minimize transfers, or set to ‘WALKING’ to minimize time spent walking.  If not included, ‘TIME’ is assumed.
 * itinerary_requests _array of trip requests_ 
 * segment_index _int_ (starting with 0)
 * start_location _Google Place_
