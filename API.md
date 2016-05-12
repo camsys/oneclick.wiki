@@ -725,3 +725,53 @@ Retrieve the global boundary for the system.
       "coordinates":
         [[[[-105.02646235099996,39.52183578300003],[-105.02673495599998,39.52182518700005], etc. . .
     }
+
+## 16. Point With Coverage Area
+
+### Description
+
+Does a given point (lat,lng) reside within the global coverage area.
+
+### URL
+
+    POST /api/v1/places/within_area
+
+### Request
+
+**Include the following Parameters in the request**	
+
+* geometry _Google Place_ 
+
+### Results
+
+**True**
+
+The point lies within the global boundary.
+
+**False**
+
+The point lies outside the global boundary.
+
+## 18. Get a List of Paratransit Service Ids
+
+### Description
+
+Used mostly for getting a list county names in Pennsylvania.  
+
+### URL
+
+    GET api/v1/services/ids
+
+### Request
+
+**Example**
+
+    GET http://oneclick-pa-qa.herokuapp.com/api/v1/services/ids
+
+### Results
+
+* service_ids _array_ An array of service ids
+
+**Example**
+   
+    {"service_ids":["lebanon","dauphin","cambria","york","northumberland","franklin"]}
