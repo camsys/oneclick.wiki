@@ -803,4 +803,5 @@ Get Traveler profile of the currently logged in user. It's currently customized 
 * ecolane_id _string_ Ecolane Id of this traveler
 
 **Example**
-        {"first_name":"George", "last_name":"Burdell", "email":"GeorgePBurdell@example.com", "walking_speed":"average", "walking_distance":2.0, "ecolane_id":12345}
+
+    {"first_name":"George", "last_name":"Burdell", "email":"GeorgePBurdell@example.com", "walking_speed":"average", "walking_distance":2.0, "ecolane_id":12345}
