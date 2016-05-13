@@ -805,3 +805,39 @@ Get Traveler profile of the currently logged in user. It's currently customized 
 **Example**
 
     {"first_name":"George", "last_name":"Burdell", "email":"GeorgePBurdell@example.com", "walking_speed":"average", "walking_distance":2.0, "ecolane_id":12345}
+
+## 21. Update Traveler Profile
+
+### Description
+
+Update Traveler profile of the currently logged in user. It's currently customized for FindMyRidePA.  Should be generalized.
+
+### URL
+
+    POST api/v1/users/update
+
+### Request
+
+**Include the following Parameters in the request**	
+
+* attributes _json_ Contains the following attributes to be updated
+* email _string_ 
+* walking_speed _string_ [slow = 2mph, average = 3mph, fast = 4mph]
+* walking_distance _float_ Maximum miles a person is willing to walk.
+
+**Example**
+
+    {
+      attributes: 
+      {
+        email: "dedwards@camsys.com", 
+        walking_speed: "average", 
+        walking_distance: "2.5"
+      }
+    }
+
+
+### Results
+
+* result _boolean_ Did the update complete successfully? 
+* message _string_
