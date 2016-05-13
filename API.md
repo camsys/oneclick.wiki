@@ -776,3 +776,31 @@ The same as #18, but the names are humanized e.g., los_angeles would become Los 
 **Example**
    
     {"service_ids":["Lebanon","Dauphin","Cambria","York","Northumberland","Franklin"]}
+
+## 20. Get Traveler Profile
+
+### Description
+
+Get Traveler profile of the currently logged in user. It's currently customized for FindMyRidePA.  Should be generalized.
+
+### URL
+
+    GET api/v1/users/profile
+
+### Request
+
+**Example**
+
+    GET http://oneclick-pa-qa.herokuapp.com/api/v1/users/profile
+
+### Results
+
+* first_name _string_
+* last_name _string_
+* email _string_
+* walking_speed _string_ [slow = 2mph, average = 3mph, fast = 4mph]
+* walking_distance _float_ Maximum distance the traveler is willing to walk on a trip (miles).
+* ecolane_id _string_ Ecolane Id of this traveler
+
+**Example**
+    {"first_name":"George","last_name":"Burdell","email":"GeorgePBurdell@example.com","walking_speed":"average","walking_distance":2.0,"ecolane_id":12345}
