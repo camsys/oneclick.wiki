@@ -113,9 +113,13 @@ Returns a list of named locations whose names match the supplied search term.  T
 * pageSize _int_
 * resultsPerPage _int_
 
+Note 1: Use a % sign for wildcards.  Otherwise an exact match will be required.  
+
+Note 2: %25 is the URL code for the % sign.
+
 **Example**
 
-    /api/v1/places/search?search_string=<search_string_including_wildcards>&maxresults=<int>&includeUserPois=<boolean>&pageSize=<int>&resultsPerPage=<int>
+    http://oneclick-pa.herokuapp.com/api/v1/places/search?search_string=%25college%25
 
 ### Results
 
