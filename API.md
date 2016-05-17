@@ -211,6 +211,7 @@ Retrieves a list of itineraries in presentation order.
 * max_walk_miles (optional) _float_ Maximum distance the traveler is willing to walk. 2 Miles is default.
 * max_walk_seconds (optional) _integer_ Maximum time the traveler is willing to walk. Infinity is default.
 * walk_mph (optional) _float_ Traveler's walking speed in MPH (Used to calculate maximum distance when max_walk_seconds is specified.  Also sent to OpenTripPlanner to determine trip times. Default is 3MPH. For travelers with a walking speed set in their profiles, this parameter will overwrite that parameter for the given trip.
+* num_itineraries (optional) _integer_ The maximum number of itineraries to be returned from OTP.  The default is 3.
 
 **Example**
 
