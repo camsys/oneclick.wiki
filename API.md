@@ -55,6 +55,13 @@ Establishes user identity for further interaction with the system.
 
 **Success**
 
+* email address _string_
+* authentication_token _string_
+* first_name _string_
+* last_name _string_
+* last_origin _Google Place_
+* last_destination _Google Place_
+
 Email address and an authentication token.  The Authentication token must be passed in all future API requests.
 
     {"email":"dedwards@camsys.com","authentication_token":"vEUuxxx5zH9Z1wgZQ7PU"}
