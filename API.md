@@ -59,8 +59,8 @@ Establishes user identity for further interaction with the system.
 * authentication_token _string_
 * first_name _string_
 * last_name _string_
-* last_origin _Google Place_
-* last_destination _Google Place_
+* last_origin _Google Place_ The origin of the last trip planned by this traveler.  
+* last_destination _Google Place_ The destination of the last trip planned for this traveler.  
 
 Email address and an authentication token.  The Authentication token must be passed in all future API requests.
 
