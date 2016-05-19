@@ -105,5 +105,17 @@ rails s
 Go to [http://localhost:3000](http://localhost:3000)
 
 ## Troubleshooting
+
 If the bundle install process displays an openssl error when attempting to install the eventmachine gem, try installing it manually using the command below and then re-running bundle install
+```
+cd /var/1-click/oneclick
+bundle config build.eventmachine --with-cppflags=-I$(brew --prefix openssl)/include
+bundle install
+```
+
+If the bundle install process displays an openssl error when attempting to install the puma gem, try installing it manually using the command below and then re-running bundle install
+```
+cd /var/1-click/oneclick
+bundle config build.puma --with-cppflags=-I$(brew --prefix openssl)/include
+bundle install
 ```
