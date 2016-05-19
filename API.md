@@ -758,7 +758,7 @@ Retrieve the global boundary for the system.
 
 ### Description
 
-Used mostly for getting a list county names in Pennsylvania.  
+Returns a list of all paratransit services. ["paratransit", "volunteer", "nemt", "tap", "dial_a_ride"]. Used mostly for getting a list county names in Pennsylvania.  
 
 ### URL
 
