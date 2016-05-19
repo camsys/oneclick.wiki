@@ -84,3 +84,18 @@ Make a copy of the database.yml file
 ```
 cp /var/1-click/oneclick/config/database.yml.travis /var/1-click/oneclick/config/database.yml
 ```
+
+Open the database.yml file with your favorite text editor and confirm it has a “development” profile. Also make sure the profile contains the appropriate connection information. Please note that if you install Postgres using homebrew, your database username is likely your current account username.
+```
+nano /var/1-click/oneclick/config/database.yml
+```
+
+Populate the database with seed data
+```
+rake db:setup
+```
+
+
+## Start the Project
+Start oneclick
+```
