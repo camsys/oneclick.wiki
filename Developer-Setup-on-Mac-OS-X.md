@@ -99,3 +99,11 @@ rake db:setup
 ## Start the Project
 Start oneclick
 ```
+rails s
+```
+
+Go to [http://localhost:3000](http://localhost:3000)
+
+## Troubleshooting
+If the bundle install process displays an openssl error when attempting to install the eventmachine gem, try installing it manually using the command below and then re-running bundle install
+```
