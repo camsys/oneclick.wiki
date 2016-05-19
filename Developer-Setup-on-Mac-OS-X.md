@@ -5,7 +5,9 @@
 + nodejs (optional)
 
 Install all of your prequisites using [homebrew](http://brew.sh/)
-`brew install git postgres postgis`
+```
+brew install git postgres postgis
+```
 
 You can optionally download and install [nodejs](https://nodejs.org/en/download/)
 
