@@ -30,7 +30,9 @@ ruby -v
 
 ## Install Postgres
 Log into Postgres
-```psql postgres```
+```
+psql postgres
+```
 
 Once you're logged in, create the one click databases
 ```
@@ -41,4 +43,44 @@ create database oneclick_test;
 Finally exit Postgres
 ```
 \q
+```
+
+## Setup Ruby Project
+
+Create a directory to store the Oneclick project
+```
+sudo mkdir /var/1-click
+```
+
+Give your account ownership of the directory
+```
+chown <your_user_name> /var/1-click
+```
+
+Navigate to the directory
+```
+cd /var/1-click
+```
+
+Clone the oneclick git project into the directory
+```
+git clone https://github.com/camsys/oneclick.git
+```
+
+## Install Project Gems
+Navigate to the oneclick project folder
+```
+cd /var/1-click/oneclick
+```
+
+Install the project gems
+```
+gem install bundler
+bundle install
+```
+
+## Setup Project Database
+Make a copy of the database.yml file
+```
+cp /var/1-click/oneclick/config/database.yml.travis /var/1-click/oneclick/config/database.yml
 ```
