@@ -175,6 +175,28 @@ Each Trip Purpose JSON object present in the trip_purposes and top_trip_purposes
 **Example**
 
     {
+       "top_trip_purposes": [
+        {
+          "name": "Medical Appointment",
+          "code": "Medical",
+          "sort_order": 1
+        },
+        {
+          "name": "Grocery Shopping",
+          "code": "Grocery",
+          "sort_order": 2
+        },
+        {
+          "name": "Dialysis",
+          "code": "Dialysis",
+          "sort_order": 3
+        },    
+        {
+          "name": "Recreation",
+          "code": "Recreation",
+          "sort_order": 4
+        }         
+      ],
       "trip_purposes": [
         {
           "name": "Medical Appointment",
@@ -185,7 +207,27 @@ Each Trip Purpose JSON object present in the trip_purposes and top_trip_purposes
           "name": "Other",
           "code": "Other",
           "sort_order": 2
-        }
+        },
+        {
+          "name": "Grocery Shopping",
+          "code": "Grocery",
+          "sort_order": 3
+        },
+        {
+          "name": "Dialysis",
+          "code": "Dialysis",
+          "sort_order": 4
+        }     
+        {
+          "name": "Senior Center",
+          "code": "Senior",
+          "sort_order": 5
+        },
+        {
+          "name": "Recreation",
+          "code": "Recreation",
+          "sort_order": 6
+        }         
       ],
       "default_trip_purpose": "Other"
     }
