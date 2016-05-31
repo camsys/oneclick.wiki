@@ -161,8 +161,13 @@ There are two ways to request this.
 
 ### Results
 
-Returns a json array of trip purposes and optionally one is specified as the default trip purpose.
+Returns the follwoing: 
 
+* trip_purposes _array_ Array of JSON trip purposes
+* top_trip_purposes _array_ Array of 4 trip purposes that are most likely to be selected by the traveler.  All four of these trip purposes will also be present in the trip_purposes array.
+* default_trip_purposes _string_ The String Id of the default trip purposes.  
+
+Each Trip Purpose JSON object present in the trip_purposes and top_trip_purposes arrays contains the following information 
 * name _string_ Display name of the trip purpose
 * code _string_ Identifier of the trip purpose
 * sort_order _int_ Indicates order that the purposes should be shown.  
