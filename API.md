@@ -952,7 +952,7 @@ Each itinerary will contain the following
 * origin _Google Place_ (optional)
 * destination _Google Place_ (optional)
  
-## 22. Get Past Trips
+## 23. Get Past Trips
 
 ### Description
 
