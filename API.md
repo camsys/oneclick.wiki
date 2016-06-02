@@ -939,15 +939,54 @@ Each trip will contain one or two itineraries.
 Each itinerary will contain the following
 
 * mode _string _
-* booking_confirmation _string_ 
-* system _string_ The system the trip was booked with 
-* customer_id _string_
-* status _string_
+* booking_confirmation _string_ (optional)
+* system _string_ The system the trip was booked with (optional)
+* customer_id _string_ (optional)
+* status _string_ (optional)
 * negotiated_pu_time _iso8601 time_
 * negotiated_do_time _iso8601 time_
-* fare _float_
-* assistant _boolean_ is their an assistant booked with this trip?
-* children _int_ how many children are traveling
-* companions _int_ how many additional companions are traveling
-* origin _Google Place_
+* fare _float_ (optional)
+* assistant _boolean_ is their an assistant booked with this trip? (optional)
+* children _int_ how many children are traveling (optional)
+* companions _int_ how many additional companions are traveling (optional)
+* origin _Google Place_ (optional)
+* destination _Google Place_ (optional)
+ 
+## 22. Get Past Trips
+
+### Description
+
+Get past trips for a traveler.  
+
+### URL
+
+    GET api/v1/trips/past_trips
+
+### Request
+
+**Include the following Parameters in the request**	
+
+* max_results _int_ (optional) the maximum number of trips to return.  The default is 10
+* start_time _iso8601 time_ (optional) only show trips that occur before this time
+
+### Results
+
+A trip array will be returned.
+
+Each trip will contain one or two itineraries.
+
+Each itinerary will contain the following
+
+* mode _string _ 
+* booking_confirmation _string_ (optional)
+* system _string_ The system the trip was booked with (optional)
+* customer_id _string_ (optional)
+* status _string_ (optional)
+* negotiated_pu_time _iso8601 time_
+* negotiated_do_time _iso8601 time_
+* fare _float_ (optional)
+* assistant _boolean_ is their an assistant booked with this trip? (optional)
+* children _int_ how many children are traveling (optional)
+* companions _int_ how many additional companions are traveling (optional)
+* origin _Google Place_ 
 * destination _Google Place_
