@@ -913,3 +913,41 @@ Update Traveler profile of the currently logged in user. It's currently customiz
 
 * result _boolean_ Did the update complete successfully? 
 * message _string_
+
+## 22. Get Future Trips
+
+### Description
+
+Get all the upcoming trips for a traveler.
+
+### URL
+
+    GET api/v1/trips/future_trips
+
+### Request
+
+**Include the following Parameters in the request**	
+
+No parameters should be included, the user is assumed to be the logged in user.
+
+### Results
+
+A trip array will be returned.
+
+Each trip will contain one or two itineraries.
+
+Each itinerary will contain the following
+
+* mode _string _
+* booking_confirmation _string_ 
+* system _string_ The system the trip was booked with 
+* customer_id _string_
+* status _string_
+* negotiated_pu_time _iso8601 time_
+* negotiated_do_time _iso8601 time_
+* fare _float_
+* assistant _boolean_ is their an assistant booked with this trip?
+* children _int_ how many children are traveling
+* companions _int_ how many additional companions are traveling
+* origin _Google Place_
+* destination _Google Place_
