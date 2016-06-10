@@ -957,14 +957,14 @@ Each itinerary will contain the following
 * wait_time _float_ total time spent waiting in seconds
 * walk_distance _float_ total distance walked in meters
 * transfers _int_ total number of transfers
-* json_legs _hash_ hash of all leg details from OpenTripPlanner. 
+* json_legs _hash_ hash of all leg details (walking directions, transit directions, shapes, etc.) from OpenTripPlanner. 
 
  
 ## 23. Get Past Trips
 
 ### Description
 
-Get past trips for a traveler.  
+Get past trips for a traveler. This only checks trips that occurred in the past year.  Passing a date will only retrieve orders between 1 year ago and that date.  Passing a max_results=N will limit the results to the N most recent trips planned within the date range.
 
 ### URL
 
@@ -975,7 +975,7 @@ Get past trips for a traveler.
 **Include the following Parameters in the request**	
 
 * max_results _int_ (optional) the maximum number of trips to return.  The default is 10
-* start_time _iso8601 time_ (optional) only show trips that occur before this time
+* end_time _iso8601 time_ (optional) only show trips that occur before this time
 
 ### Results
 
@@ -985,7 +985,7 @@ Each trip will contain one or two itineraries.
 
 Each itinerary will contain the following
 
-* mode _string _ 
+* mode _string _
 * booking_confirmation _string_ (optional)
 * system _string_ The system the trip was booked with (optional)
 * customer_id _string_ (optional)
@@ -996,5 +996,12 @@ Each itinerary will contain the following
 * assistant _boolean_ is their an assistant booked with this trip? (optional)
 * children _int_ how many children are traveling (optional)
 * companions _int_ how many additional companions are traveling (optional)
-* origin _Google Place_ 
+* origin _Google Place_
 * destination _Google Place_
+* duration _float_ duration of trips in seconds
+* walk_time _float_ total walk time of trip in seconds
+* transit_time _float_ total time spent traveling in a vehicle in seconds
+* wait_time _float_ total time spent waiting in seconds
+* walk_distance _float_ total distance walked in meters
+* transfers _int_ total number of transfers
+* json_legs _hash_ hash of all leg details (walking directions, transit directions, shapes, etc.) from OpenTripPlanner.
