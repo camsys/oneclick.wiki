@@ -949,8 +949,16 @@ Each itinerary will contain the following
 * assistant _boolean_ is their an assistant booked with this trip? (optional)
 * children _int_ how many children are traveling (optional)
 * companions _int_ how many additional companions are traveling (optional)
-* origin _Google Place_ (optional)
-* destination _Google Place_ (optional)
+* origin _Google Place_
+* destination _Google Place_
+* duration _float_ duration of trips in seconds
+* walk_time _float_ total walk time of trip in seconds
+* transit_time _float_ total time spent traveling in a vehicle in seconds
+* wait_time _float_ total time spent waiting in seconds
+* walk_distance _float_ total distance walked in meters
+* transfers _int_ total number of transfers
+* json_legs _hash_ hash of all leg details from OpenTripPlanner. 
+
  
 ## 23. Get Past Trips
 
