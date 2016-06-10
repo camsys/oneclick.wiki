@@ -489,10 +489,10 @@ Send trip emails to the traveler.
     {
       "email_itineraries": [
         {
-          "email_address": "dbenoff@camsys.com",
+          "email_address": "user@camsys.com",
           "itineraries": [
             {
-              trip_id:"1",
+              "trip_id":"1"
             }
           ]
         }
