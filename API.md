@@ -893,6 +893,8 @@ Update Traveler profile of the currently logged in user. It's currently customiz
 **Include the following Parameters in the request**	
 
 * attributes _json_ Contains the following attributes to be updated
+* first_name _string_
+* last_name _string_
 * email _string_ 
 * walking_speed _string_ [slow = 2mph, average = 3mph, fast = 4mph]
 * walking_distance _float_ Maximum miles a person is willing to walk.
