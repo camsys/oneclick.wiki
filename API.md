@@ -487,7 +487,7 @@ Send trip emails to the traveler.
 **Example**
 
     {
-      "trip_link": "http://rtd-qa.camsys-apps.com/#/plan/",
+      "trip_link": "http://url-to-list-trip.camsys-apps.com/#/trip/",
       "email_itineraries": [
         {
           "from_address": "sender@camsys.com",
