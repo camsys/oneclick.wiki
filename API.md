@@ -1010,3 +1010,23 @@ Each itinerary will contain the following
 * walk_distance _float_ total distance walked in meters
 * transfers _int_ total number of transfers
 * json_legs _hash_ hash of all leg details (walking directions, transit directions, shapes, etc.) from OpenTripPlanner.
+
+## 24. Create Map For Trip Itineraries
+
+### Description
+
+Generate images of each itinerary map for the specified trip 
+
+### URL
+
+    POST /api/v1/itineraries/request_create_map
+
+### Request
+
+**Include the following Parameters in the request**	
+* trip_id _int_ 
+
+**Example**
+
+{ "trip_id": 100}
+
