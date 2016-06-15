@@ -1024,7 +1024,9 @@ Generate images of each itinerary map for the specified trip. It's currently cus
 ### Request
 
 **Include the following Parameters in the request**	
-* trip_id _int_ 
+* trip_id _int_
+OR
+* itinerary_ids _array_ of integers
 
 **Trip Id Example**
     
