@@ -1030,3 +1030,13 @@ Generate images of each itinerary map for the specified trip
 
 { "trip_id": 100}
 
+### Results
+
+**Success**
+
+200
+
+**Failure**
+
+Error Message
+
