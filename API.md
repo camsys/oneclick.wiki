@@ -1015,7 +1015,7 @@ Each itinerary will contain the following
 
 ### Description
 
-Generate images of each itinerary map for the specified trip 
+Generate images of each itinerary map for the specified trip. It's currently customized for Denver Trip Planner.
 
 ### URL
 
@@ -1029,6 +1029,35 @@ Generate images of each itinerary map for the specified trip
 **Example**
 
 { "trip_id": 100}
+
+### Results
+
+**Success**
+
+200
+
+**Failure**
+
+Error Message
+
+## 25. Itinerary Map Image Status
+
+### Description
+
+Checks to see if a rendered map image is available for the specified itineraries. It's currently customized for Denver Trip Planner.
+
+### URL
+
+    POST /api/v1/itineraries/map_status
+
+### Request
+
+**Include the following Parameters in the request**	
+* id _int_  Comma separated list of itineraries 
+
+**Example**
+
+{ "id": 100}
 
 ### Results
 
