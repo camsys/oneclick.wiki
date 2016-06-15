@@ -1063,13 +1063,13 @@ Checks to see if a rendered map image is available for the specified itineraries
 
 **Success**
 
-{
-  "itineraries": [{
-    "id": 100,
-    "has_map": true,
-    "url": "/uploads/itinerary/map_image/100/itinerary_map20160614-4212-1xc3gc1.png"
-  }]
-}
+    {
+	  "itineraries": [{
+		  "id": 100,
+		  "has_map": true,
+		  "url": "/uploads/itinerary/map_image/100/itinerary_map20160614-4212-1xc3gc1.png"
+	  }]
+    }
 
 **Failure**
 
