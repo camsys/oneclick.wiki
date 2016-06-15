@@ -1026,9 +1026,11 @@ Generate images of each itinerary map for the specified trip. It's currently cus
 **Include the following Parameters in the request**	
 * trip_id _int_ 
 
-**Example**
+**Trip Id Example**
+    { "trip_id": 100}
 
-{ "trip_id": 100}
+**Itinerary Ids Example**
+    { "itinerary_ids": [100]}
 
 ### Results
 
