@@ -404,7 +404,9 @@ Cancel 1 or more booked itineraries
 
 **Include the following Parameters in the url**	
 
-* bookingcancellation_request _array_ of itinerary ids
+* bookingcancellation_request _array_ of itinerary ids or booking_confirmations
+* itinerary_id _int_ points to the id of a trip booked through 1-Click
+* booking_confirmation _string_ the booking confirmation of a trip that was not necessarily booked through 1-Click.
 
 **Example**
 
@@ -415,7 +417,10 @@ Cancel 1 or more booked itineraries
         },
         {
           "itinerary_id": "4"
-        }   
+        } ,
+        {
+          "booking_confirmation": "3423424"
+        }
       ]
     }
 
