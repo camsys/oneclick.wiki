@@ -502,6 +502,20 @@ Send trip emails to the traveler.
       ]
     }
 
+**Example with Itineraries Specified (Denver Trip Planner)**
+    {
+      "trip_link": "http://rtd-qa.camsys-apps.com/#/plan/",
+      "email_itineraries": [
+        {
+          "from_address": "user@camsys.com",
+          "subject": "test2",
+          "email_address": "lcaraballo@camsys.com",
+          "trip_id": 38,
+          "itinerary_ids": [96]
+        }
+      ]
+    }
+
 ### Results
 
 **Success**
