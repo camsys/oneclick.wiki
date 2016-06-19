@@ -508,6 +508,7 @@ Send trip emails to the traveler.
     }
 
 **Example with Itineraries Specified (Denver Trip Planner)**
+
     {
       "trip_link": "http://rtd-qa.camsys-apps.com/#/plan/",
       "email_itineraries": [
