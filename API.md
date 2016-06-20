@@ -1039,7 +1039,7 @@ Generate images of each itinerary map for the specified trip. It's currently cus
 
 ### URL
 
-    POST /api/v1/itineraries/request_create_map
+    POST /api/v1/itineraries/request_create_maps
 
 ### Request
 
