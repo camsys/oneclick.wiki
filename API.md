@@ -318,17 +318,14 @@ Each Itinerary object contains the following:
 * end_time _ISO8601_  Trip ending time
 * discounts _Array_ This is a json array of potential discounts.  It is used for guest users only.  For guest users who are interested in shared ride trips, a list of potential fares, comments, and funding sources will be returned.  This information is the format: 
 
-      [{"fare"=>2.35, "comment"=>"Senior Citizens", "funding_source"=>"Lottery"}, {"fare"=>3.2, "comment"=>"Medical Transportation", "funding_source"=>"MATP"}]
+      [{"fare"=>2.35, "comment"=>"Senior Citizens", "funding_source"=>"Lottery"}]
 
-
-* start_time
-* end_time
-* start_location
-* end_location
-* service_name
-* segment_index indicates which segment of the itinerary request the itinerary is related to.
-* json_legs _array_ the indidivual trip legs.  E.g., 1) walk to the bus, 2) take bus #12, 3) walk to destination.
-* pre-booking questions {code, options, question} For bookable itineraries, defines additional questions that need to be answered by the traveler.
+* start_location _Google Place_ Origin of the itinerary
+* end_location _Google Place_ Destination of the itinerary
+* service_name _string_ The name of the service. e.g., Rabbit Transit, MBTA, etc.
+* segment_index _int_ indicates which segment of the itinerary request the itinerary is related to.
+* json_legs _array_ the individual trip legs.  E.g., 1) walk to the bus, 2) take bus #12, 3) walk to destination.  This information is provided directly from OpenTripPlanner legs and includes service names, route names, etc.
+* pre-booking questions _array_ {code, options, question} For bookable itineraries, This parameter defines additional questions that need to be answered by the traveler before booking.  
 
 ## 6. Book Itineraries
 
