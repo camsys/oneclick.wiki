@@ -316,12 +316,7 @@ Each Itinerary object contains the following:
 * bookable _boolean_ Is this a bookable trip?
 * start_time _ISO8601_ Trip starting time
 * end_time _ISO8601_  Trip ending time
-* discounts _Array_ This is a json array of potential discounts.  It is used for guest users only.  For guest users who are interested in shared ride trips, a list of potential fares, comments, and funding sources will be returned.  This information is the format: 
-
-
-      [{"fare"=>2.35, "comment"=>"Senior Citizens", "funding_source"=>"Lottery"}]
-
-
+* discounts _Array_ This is a json array of potential discounts.  It is used for guest users only.  For guest users who are interested in shared ride trips, a list of potential fares, comments, and funding sources will be returned.  This information is the format: [{"fare"=>2.35, "comment"=>"Senior Citizens", "funding_source"=>"Lottery"}]
 * start_location _Google Place_ Origin of the itinerary
 * end_location _Google Place_ Destination of the itinerary
 * service_name _string_ The name of the service. e.g., Rabbit Transit, MBTA, etc.
