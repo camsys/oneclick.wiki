@@ -307,6 +307,7 @@ Modes Accepted
 
 Each Itinerary object contains the following:
 
+* cost _float_ (Optional) Cost of the itinerary, if it is known
 * duration _int_ Duration of trip in seconds
 * walk_time _int_ Time spent walking in seconds
 * transit_time _int_ Time spent on a vehicle in seconds
