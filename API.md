@@ -301,10 +301,30 @@ Modes Accepted
 
 * trip_id _integer_
 * trip_token _string_ Optionally, if specified on the call to create the trip.
+* itineraries _array_ An array of itinerary objects.  See below for more details.
+
+#### Itinerary 
+
+Each Itinerary object contains the following:
+
+* duration _int_ Duration of trip in seconds
+* walk_time _int_ Time spent walking
+* transit_time
+* wait_time
+* walk_distance
+* transfers
+* bookable
+* start_time
+* end_time
+* discounts
+* start_time
+* end_time
+* start_location
+* end_location
+* service_name
 * segment_index indicates which segment of the itinerary request the itinerary is related to.
-* legs _array_ the indidivual trip legs.  E.g., 1) walk to the bus, 2) take bus #12, 3) walk to destination.
+* json_legs _array_ the indidivual trip legs.  E.g., 1) walk to the bus, 2) take bus #12, 3) walk to destination.
 * pre-booking questions {code, options, question} For bookable itineraries, defines additional questions that need to be answered by the traveler.
-* trip_token _string_ (Optionally, one can be specified in the call)
 
 ## 6. Book Itineraries
 
