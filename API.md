@@ -978,7 +978,7 @@ No parameters should be included, the user is assumed to be the logged in user.
 
 A trip array will be returned.
 
-Each trip will contain a hash of either 1 or two itineraries.  They keys for these itineraies will be
+Each trip will contain a hash of either 1 or two itineraries.  They keys for these itineraries will be
 
 * 0 For the first itinerary in the trip. (i.e., the Outbound Itinerary)
 * 1 For the second itinerary in the trip. (.e., the Return Itinerary).  Note: The return itinerary is optional.
@@ -1028,7 +1028,10 @@ Get past trips for a traveler. This only checks trips that occurred in the past 
 
 A trip array will be returned.
 
-Each trip will contain one or two itineraries.
+Each trip will contain a hash of either 1 or two itineraries.  They keys for these itineraries will be
+
+* 0 For the first itinerary in the trip. (i.e., the Outbound Itinerary)
+* 1 For the second itinerary in the trip. (.e., the Return Itinerary).  Note: The return itinerary is optional.
 
 Each itinerary will contain the following
 
@@ -1037,8 +1040,8 @@ Each itinerary will contain the following
 * system _string_ The system the trip was booked with (optional)
 * customer_id _string_ (optional)
 * status _string_ (optional)
-* negotiated_pu_time _iso8601 time_
-* negotiated_do_time _iso8601 time_
+* departure _iso8601 time_
+* arrival _iso8601 time_
 * fare _float_ (optional)
 * assistant _boolean_ is their an assistant booked with this trip? (optional)
 * children _int_ how many children are traveling (optional)
