@@ -1148,9 +1148,11 @@ Note: You need either booking_confirmations OR trip_id.  Both are not needed.
 **Example**
 
 Example using booking confirmations
+
 {"email_address": "dedwards8@gmail.com", "booking_confirmations": ["16233178", "16233179"]}
 
 Example using trip_id.
+
 {"email_address": "dedwards8@gmail.com", "trip_id": "3838"}
 
 ### Results
