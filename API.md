@@ -1126,3 +1126,40 @@ Checks to see if a rendered map image is available for the specified itineraries
 
 Error Message
 
+## 26. Trip Email
+
+### Description
+
+Email trip details from either a trip_id or a list of booking_confirmations.
+
+### URL
+
+    POST /api/v1/trips/email
+
+### Request
+
+**Include the following Parameters in the request**	
+* email_address _string_  Comma separated string of emails
+* booking_confirmations _array_ (Optional: If this is not specified, trip_id must be specified) array of strings of booking booking confirmation numbers 
+* trip_id _int_ (Optional: If this is not specified, booking_confirmations must be specified) Integer of the trip id 
+
+Note: You need either booking_confirmations OR trip_id.  Both are not needed. 
+
+**Example**
+
+Example using booking confirmations
+{"email_address": "dedwards8@gmail.com", "booking_confirmations": ["16233178", "16233179"]}
+
+Example using trip_id.
+{"email_address": "dedwards8@gmail.com", "trip_id": "3838"}
+
+### Results
+
+**Success**
+
+Returns 200
+
+**Failure**
+
+Error Message
+
