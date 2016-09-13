@@ -81,6 +81,13 @@ gem install bundler
 bundle install
 ```
 
+If the above fails with a puma compilation issue:
+```
+gem install puma -v '2.8.2' -- --with-opt-dir=/usr/local/opt/openssl
+bundle install
+```
+
+
 ## Setup Project Database
 Make a copy of the database.yml file
 ```
