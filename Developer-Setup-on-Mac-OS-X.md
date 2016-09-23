@@ -6,7 +6,7 @@
 
 Install all of your prequisites using [homebrew](http://brew.sh/)
 ```
-brew install git postgres postgis redis phantomjs
+brew install git postgres postgis redis phantomjs imagemagick
 ```
 
 You can optionally download and install [nodejs](https://nodejs.org/en/download/)
