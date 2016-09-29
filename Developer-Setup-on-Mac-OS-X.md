@@ -110,8 +110,7 @@ Start oneclick
 ```
 rails s
 ```
-
-### For map functionality, you will need to also start Redis and Sidekiq:
+For map functionality, you will need to also start Redis and Sidekiq:
 ``` brew services start redis ```
 ``` bundle exec sidekiq ```
 
