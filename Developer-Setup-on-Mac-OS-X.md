@@ -111,8 +111,10 @@ Start oneclick
 rails s
 ```
 For map functionality, you will need to also start Redis and Sidekiq:
-``` brew services start redis ```
-``` bundle exec sidekiq ```
+``` 
+brew services start redis
+bundle exec sidekiq
+```
 
 Go to [http://localhost:3000](http://localhost:3000)
 
