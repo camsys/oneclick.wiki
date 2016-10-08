@@ -143,6 +143,7 @@ Create an uberX service.
      rake oneclick:create_uberx_service
 
 Set the following environment variables:
+
      UBER_SERVER_TOKEN:
      UBER_CLIENT_ID:
      UBER_CLIENT_SECRET: 
