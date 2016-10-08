@@ -136,7 +136,7 @@ bundle install
 
 ## Optional Configuration
 
-## Get uberX Estimates in Trip Request
+### Get uberX Estimates in Trip Request
 
 Create an uberX service.
 
