@@ -133,3 +133,16 @@ cd /var/1-click/oneclick
 bundle config build.puma --with-cppflags=-I$(brew --prefix openssl)/include
 bundle install
 ```
+
+## Optional Configuration
+
+## Get uberX Estimates in Trip Request
+
+Create an uberX service.
+
+     rake oneclick:create_uberx_service
+
+Set the following environment variables:
+     UBER_SERVER_TOKEN:
+     UBER_CLIENT_ID:
+     UBER_CLIENT_SECRET: 
