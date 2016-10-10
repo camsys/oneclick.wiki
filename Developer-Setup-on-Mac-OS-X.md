@@ -138,12 +138,16 @@ bundle install
 
 ### Get uberX Estimates in Trip Request
 
-Create an uberX service.
+Turn on the Ride Hailing Mode
 
-     rake oneclick:create_uberx_service
+     run rake oneclick:enable_ride_hailing_mode
 
 Set the following environment variables:
 
      UBER_SERVER_TOKEN:
      UBER_CLIENT_ID:
      UBER_CLIENT_SECRET: 
+
+Create an uberX service.
+
+     rake oneclick:create_uberx_service
