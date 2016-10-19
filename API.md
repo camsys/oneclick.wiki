@@ -504,6 +504,27 @@ Send trip emails to the traveler.
 
 **Include the following Parameters in the request**	
 
+* email_address _string_ email address
+AND EITHER:
+* trip_id _int_ ID of current trip
+OR:
+* booking_confirmations _array_ Array containing a Booking Confirmation Number
+
+**Example with Trip ID**
+
+    {
+      "email_address": "email@camsys.com",
+      "trip_id": 1
+    }
+
+**Example with Multiple Recipients and Booking Confirmation**	
+
+    {
+      "email_address": "email@camsys.com, user@camsys.com",
+      "booking_confirmations": ["1695914"]
+    }
+
+**For Denver RTD Only**
 * email_itineraries _array_ Array of trips to email each contains email address and trip id.
 * email_address _string_ email address
 * trip_id _int_ 
