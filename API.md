@@ -498,7 +498,8 @@ Send trip emails to the traveler.
 
 ### URL
 
-    POST /api/v1/itineraries/email
+    POST /api/v1/trips/email
+    POST /api/v1/itineraries/email (Denver RTD Only)
 
 ### Request
 
