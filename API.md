@@ -1203,8 +1203,6 @@ Pass a locale and an array of translation key and get back a dictionary of those
 * locale _string_  String of locale e.g., "en" or "es"
 * translations _array_ An array of translations 
 
-Note: You need either booking_confirmations OR trip_id.  Both are not needed. 
-
 **Example**
 
 Example body
@@ -1219,3 +1217,30 @@ Example body
       "mode_walk": null
     }
 
+## 27. All Translations
+
+### Description
+
+Get all translations for a specific locale or for all locales.
+### URL
+
+    GET /api/v1/translations/all
+
+### Request
+
+**Include the following Parameters in the request**	
+* locale _string_  (Optional) String of locale e.g., "en" or "es"
+
+**Examples**
+
+Get all translations for all locales.
+
+    [http://oneclick-pa-qa.camsys-apps.com/api/v1/translations/all](http://oneclick-pa-qa.camsys-apps.com/api/v1/translations/all)
+
+Get all translations for Spanish only.
+
+    [http://oneclick-pa-qa.camsys-apps.com/api/v1/translations/all?locale=es](http://oneclick-pa-qa.camsys-apps.com/api/v1/translations/all?locale=es)
+
+### Results
+
+    {"es":{"hello":"hola","goodbye":"adios"},"en":{"hello":"Hi","goodbye":"Good bye"}}
