@@ -1187,3 +1187,35 @@ Returns 200
 
 Error Message
 
+## 27. Find Translations
+
+### Description
+
+Pass a locale and an array of translation key and get back a dictionary of those translations.
+
+### URL
+
+    POST /api/v1/translations/find
+
+### Request
+
+**Include the following Parameters in the request**	
+* locale _string_  String of locale e.g., "en" or "es"
+* translations _array_ An array of translations 
+
+Note: You need either booking_confirmations OR trip_id.  Both are not needed. 
+
+**Example**
+
+Example body
+
+    {"locale": "en", "translations": ["splash", "welcome", "mode_walk"]}
+
+### Results
+
+    {
+      "splash": "<html>Hello World!</html>",
+      "welcome": "Welcome",
+      "mode_walk": null
+    }
+
