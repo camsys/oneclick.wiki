@@ -1217,7 +1217,7 @@ Example body
       "mode_walk": null
     }
 
-## 27. All Translations
+## 28. All Translations
 
 ### Description
 
@@ -1235,11 +1235,11 @@ Get all translations for a specific locale or for all locales.
 
 Get all translations for all locales.
 
-    [http://oneclick-pa-qa.camsys-apps.com/api/v1/translations/all](http://oneclick-pa-qa.camsys-apps.com/api/v1/translations/all)
+[http://oneclick-pa-qa.camsys-apps.com/api/v1/translations/all](http://oneclick-pa-qa.camsys-apps.com/api/v1/translations/all)
 
 Get all translations for Spanish only.
 
-    [http://oneclick-pa-qa.camsys-apps.com/api/v1/translations/all?locale=es](http://oneclick-pa-qa.camsys-apps.com/api/v1/translations/all?locale=es)
+[http://oneclick-pa-qa.camsys-apps.com/api/v1/translations/all?locale=es](http://oneclick-pa-qa.camsys-apps.com/api/v1/translations/all?locale=es)
 
 ### Results
 
