@@ -1229,7 +1229,7 @@ Get all translations for a specific locale or for all locales.
 ### Request
 
 **Include the following Parameters in the request**	
-* locale _string_  (Optional) String of locale e.g., "en" or "es"
+* lang _string_  (Optional) String of locale e.g., "en" or "es"
 
 **Examples**
 
@@ -1239,8 +1239,14 @@ Get all translations for all locales.
 
 Get all translations for Spanish only.
 
-[http://oneclick-pa-qa.camsys-apps.com/api/v1/translations/all?locale=es](http://oneclick-pa-qa.camsys-apps.com/api/v1/translations/all?locale=es)
+[http://oneclick-pa-qa.camsys-apps.com/api/v1/translations/all?lang=es](http://oneclick-pa-qa.camsys-apps.com/api/v1/translations/all?lang=es)
 
 ### Results
 
+For all locales, the results will look like this
+
     {"es":{"hello":"hola","goodbye":"adios"},"en":{"hello":"Hi","goodbye":"Good bye"}}
+
+For specific locales, the locale is omitted and only the dictionary is returned.
+
+    {"hello":"hola","goodbye":"adios"}
