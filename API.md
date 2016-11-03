@@ -1250,3 +1250,24 @@ For all locales, the results will look like this
 For specific locales, the locale is omitted and only the dictionary is returned.
 
     {"hello":"hola","goodbye":"adios"}
+
+## 29. Recent Places
+
+### Description
+
+Get the 4 most recently used places for a logged in user.
+
+### URL
+
+    GET /api/v1/places/recent
+
+### Request
+
+**Include the following Parameters in the request header**	
+* X-User-Token
+* X-User-Email
+
+### Results
+
+An array of the 4 most recent places.
+
