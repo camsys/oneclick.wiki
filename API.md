@@ -976,6 +976,16 @@ Supported Attributes
         walking_speed: "average", 
         walking_distance: "2.5"
       }
+      characteristics:
+      {
+        veteran: true,
+        ada_eligible: false
+      }
+      accommodations:
+      {
+        stretcher: false,
+        folding_wheelchair: true
+      }
     }
 
 
