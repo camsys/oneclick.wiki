@@ -278,21 +278,21 @@ Modes Accepted
     {
       "user_profile":
       {
-        attributes: 
+        "attributes": 
         {
-          email: "dedwards@camsys.com", 
-          walking_speed: "average", 
-          walking_distance: "2.5"
+          "email": "dedwards@camsys.com", 
+          "walking_speed": "average", 
+          "walking_distance": "2.5"
         },
-        characteristics:
+        "characteristics":
         {
-          veteran: true,
-          ada_eligible: false
+          "veteran": true,
+          "ada_eligible": false
         },
-        accommodations:
+        "accommodations":
         {
-          stretcher: false,
-          folding_wheelchair: true
+          "stretcher": false,
+          "folding_wheelchair": true
         }
       },      
       "trip_purpose": trip_purpose_code,
