@@ -248,7 +248,7 @@ Retrieves a list of itineraries in presentation order.
 
 * user_profile _json_ A json that updates the user's profile.  This will be done before the plan call is run.  
    
-     {
+    {
       attributes: 
       {
         email: "dedwards@camsys.com", 
