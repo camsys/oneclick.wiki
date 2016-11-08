@@ -248,24 +248,24 @@ Retrieves a list of itineraries in presentation order.
 
 * user_profile _json_ A json that updates the user's profile.  This will be done before the plan call is run.  
    
-    {
-      attributes: 
-      {
-        email: "dedwards@camsys.com", 
-        walking_speed: "average", 
-        walking_distance: "2.5"
-      },
-      characteristics:
-      {
-        veteran: true,
-        ada_eligible: false
-      },
-      accommodations:
-      {
-        stretcher: false,
-        folding_wheelchair: true
-      }
-    }
+     {
+       attributes: 
+       {
+         email: "dedwards@camsys.com", 
+         walking_speed: "average", 
+         walking_distance: "2.5"
+       },
+       characteristics:
+       {
+         veteran: true,
+         ada_eligible: false
+       },
+       accommodations:
+       {
+         stretcher: false,
+         folding_wheelchair: true
+       }
+     }
 
 * trip_purpose _string_
 * trip_token:_string_
