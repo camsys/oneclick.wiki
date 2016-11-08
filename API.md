@@ -956,7 +956,11 @@ Update Traveler profile of the currently logged in user. It's currently customiz
 
 **Include the following Parameters in the request**	
 
-* attributes _json_ Contains the following attributes to be updated
+* attributes _json_ Contain attributes to be updated.
+* characteristics _json_ Contains updated characteristics questions.
+* accommodations _json_ Contains updated accommodations question.
+
+Supported Attributes
 * first_name _string_
 * last_name _string_
 * email _string_ 
