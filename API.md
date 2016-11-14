@@ -984,28 +984,30 @@ Supported Attributes
 * first_name _string_
 * last_name _string_
 * email _string_ 
+* lang _string_ (e.g., 'en', 'es')
 * walking_speed _string_ [slow = 2mph, average = 3mph, fast = 4mph]
 * walking_distance _float_ Maximum miles a person is willing to walk.
 
 **Example**
 
     {
-      attributes: 
+      "attributes": 
       {
         email: "dedwards@camsys.com", 
         walking_speed: "average", 
         walking_distance: "2.5"
       },
-      characteristics:
+      "characteristics":
       {
         veteran: true,
         ada_eligible: false
       },
-      accommodations:
+      "accommodations":
       {
         stretcher: false,
         folding_wheelchair: true
-      }
+      },
+      "lang":"es"
     }
 
 
