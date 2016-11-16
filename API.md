@@ -1305,5 +1305,5 @@ Get the 4 most recently used places for a logged in user.
 
 ### Results
 
-An array of the 4 most recent places.
+An array of the 20 most recent places.
 
