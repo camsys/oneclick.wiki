@@ -321,6 +321,9 @@ Modes Accepted
 
 * trip_id _integer_
 * trip_token _string_ Optionally, if specified on the call to create the trip.
+* purposes _array_ Array of relevant purposes for the itineraries returned. Name and Code.
+* characteristics _array_ Array of relevant characteristics for the itineraries returned. Name, Code, and Question.
+* accommodations _array_ Array of relevant accommodations for the itineraries returned. Name, Code, and Question.
 * itineraries _array_ An array of itinerary objects.  See below for more details.
 
 #### Itinerary 
@@ -344,7 +347,6 @@ Each Itinerary object contains the following:
 * segment_index _int_ indicates which segment of the itinerary request the itinerary is related to.
 * json_legs _array_ the individual trip legs.  E.g., 1) walk to the bus, 2) take bus #12, 3) walk to destination.  This information is provided directly from OpenTripPlanner legs and includes service names, route names, etc.
 * pre-booking questions _array_ {code, options, question} For bookable itineraries, This parameter defines additional questions that need to be answered by the traveler before booking.  
-
 
     {
       "trip_id": 16,
@@ -390,8 +392,6 @@ Each Itinerary object contains the following:
       ],
       "itineraries": [ <ITINERARIES LISTED HERE> ]
     }
-
-
 
 ## 6. Book Itineraries
 
