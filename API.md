@@ -294,7 +294,46 @@ Modes Accepted
           "stretcher": false,
           "folding_wheelchair": true
         }
-      },      
+      }, 
+      "purposes": [
+        {
+          "name": "Grocery",
+          "code": "grocery"
+        },
+        {
+          "name": "Medical",
+          "code": "medical"
+        }
+      ],
+      "characteristics": [
+        {
+          "name": "Disabled",
+          "code": "disabled",
+          "note": "Do you have a permanent or temporary disability?"
+        },
+        {
+          "name": "Veteran",
+          "code": "veteran",
+          "note": "Are you a military veteran?"
+        }
+      ],
+      "accommodations": [
+        {
+          "name": "Folding wheelchair accessible.",
+          "code": "folding_wheelchair_accessible",
+          "note": "Do you need a vehicle that has space for a folding wheelchair?"
+        },
+        {
+          "name": "Motorized wheelchair accessible.",
+          "code": "motorized_wheelchair_accessible",
+          "note": "Do you need a vehicle than has space for a motorized wheelchair?"
+        },
+        {
+          "name": "Curb-to-curb",
+          "code": "curb_to_curb",
+          "note": "Do you need delivery to the curb in front of your home?"
+        }
+      ],
       "trip_purpose": trip_purpose_code,
       "trip_token": unique_trip_token (optional),
       "optimize": optimization_code (optional),
