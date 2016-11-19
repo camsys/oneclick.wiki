@@ -348,6 +348,7 @@ Each Itinerary object contains the following:
 * json_legs _array_ the individual trip legs.  E.g., 1) walk to the bus, 2) take bus #12, 3) walk to destination.  This information is provided directly from OpenTripPlanner legs and includes service names, route names, etc.
 * pre-booking questions _array_ {code, options, question} For bookable itineraries, This parameter defines additional questions that need to be answered by the traveler before booking.  
 
+**Example**
 
     {
       "trip_id": 16,
