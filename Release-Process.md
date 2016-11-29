@@ -13,9 +13,9 @@ All example below assume a release called v1.8.1
 
 1.  Edit version.rb
 
-     change the version number to be v1.8.1-rc.1 
+     change the version number to be `v1.8.1-rc.1`
 
-    Note: Each time the QA servers are updated, increment the release candidate number.  e.g., v1.8.1-rc.2, v1.8.1-rc.3, etc.
+    Note: Each time the QA servers are updated, increment the release candidate number.  e.g., `v1.8.1-rc.2`, `v1.8.1-rc.3`, etc.
 
 1.  Push Changes to GitHub
   
@@ -37,6 +37,6 @@ All example below assume a release called v1.8.1
 
 1.  Run Update Tasks
 
-    ```heroku run rake update:v1.8.1```
+    ```heroku run rake update:v1.8.1 -a oneclick-pa-qa```
 
     
