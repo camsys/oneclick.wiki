@@ -48,4 +48,6 @@ All example below assume a release called v1.8.1 being pushed to a heroku server
 
    Alert everyone on the team that the QA servers have been updated and the developers are responsible for moving their own tickets.
 
-    
+## Fixing Bugs on QA Release
+
+All bug fixes should be committed to the release branch (e.g. 1.8.1) and pushed to GitHub. Work with QA team to push these fixes back up to QA.
