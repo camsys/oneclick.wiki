@@ -6,7 +6,7 @@ All example below assume a release called v1.8.1 being pushed to a heroku server
 
 1. Alert QA Team
 
-    Let the QA team know that the QA servers are going to be updated.
+    Ask the QA team politely if you may update the QA servers.
 
 1. Create a release branch
 
