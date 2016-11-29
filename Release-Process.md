@@ -12,6 +12,7 @@ All example below assume a release called v1.8.1
 
      ```
      git checkout develop   # Make that you are on develop
+     git pull               # Get the latest code from GitHub
      git checkout -b 1.8.1  # Create a new branch based on develop
      ```
 
