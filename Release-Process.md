@@ -15,19 +15,23 @@ All example below assume a release called v1.8.1
 
     Note: Each time the QA servers are updated, increment the release candidate number.  e.g., v1.8.1-rc.2, v1.8.1-rc.3, etc.
 
+3.  Edit Release Task
+
+4.  Push Changes to GitHub
+
      git add config/initializers/version.rb
      git commit -m "Updating version."
      git push origin 1.8.1
 
-3.  (Optional) Backup the database of the QA server.
+5.  (Optional) Backup the database of the QA server.
 
     heroku pg:backups capture -a oneclick-pa-qa
 
-4.  Update QA Server
+6.  Update QA Server
 
     git push oneclick-pa-qa 1.8.1:master (note: sometimes you may need to add the --force tag)
 
-5.  Run Update Tasks
+7.  Run Update Tasks
 
     heroku run rake update:v1.8.1
 
