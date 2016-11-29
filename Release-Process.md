@@ -4,9 +4,9 @@ Code freeze is COB on the second Tuesday of each sprint. At this point develop i
 
 All example below assume a release called v1.8.1
 
-0. Prequisite
+1. Alert QA Team
 
-Let the QA team know that the QA servers are going to be updated.
+    Let the QA team know that the QA servers are going to be updated.
 
 1. Create a release branch
 
