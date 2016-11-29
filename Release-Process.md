@@ -38,7 +38,7 @@ All example below assume a release called v1.8.1
 
     ```git push oneclick-pa-qa 1.8.1:master```
     
-    (note: sometimes you may need to add the --force tag)
+    (note: sometimes you may need to add the ```--force``` tag)
 
 1.  Run Update Tasks
 
