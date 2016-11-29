@@ -39,4 +39,8 @@ All example below assume a release called v1.8.1
 
     ```heroku run rake update:v1.8.1 -a oneclick-pa-qa```
 
+1.  Mark tickets that are ready for QA as "Ready for QA".
+
+   Alert everyone on the team that the QA servers have been updated and the developers are responsible for moving their own tickets.
+
     
