@@ -1008,10 +1008,50 @@ Get Traveler profile of the currently logged in user. It's currently customized 
 * walking_speed _string_ [slow = 2mph, average = 3mph, fast = 4mph]
 * walking_distance _float_ Maximum distance the traveler is willing to walk on a trip (miles).
 * ecolane_id _string_ Ecolane Id of this traveler
+* lang _string_ preferred language of the traveler
+* characteristics _array_ Hash array of answered characteristics questions
+* accommodations _array_ Hash array of answered accommodations questions
 
 **Example**
 
-    {"first_name":"George", "last_name":"Burdell", "email":"GeorgePBurdell@example.com", "walking_speed":"average", "walking_distance":2.0, "ecolane_id":12345}
+    {
+      "first_name":"George", 
+      "last_name":"Burdell", 
+      "email":"GeorgePBurdell@example.com", 
+      "walking_speed":"average", 
+      "walking_distance":2.0, 
+      "ecolane_id":12345,
+      "lang": "en",
+      "characteristics": [
+        {
+          "name": "Disabled",
+          "code": "disabled",
+          "note": "Do you have a permanent or temporary disability?"
+        },
+        {
+          "name": "Veteran",
+          "code": "veteran",
+          "note": "Are you a military veteran?"
+        }
+      ],
+      "accommodations": [
+        {
+          "name": "Folding wheelchair accessible.",
+          "code": "folding_wheelchair_accessible",
+          "note": "Do you need a vehicle that has space for a folding wheelchair?"
+        },
+        {
+          "name": "Motorized wheelchair accessible.",
+          "code": "motorized_wheelchair_accessible",
+          "note": "Do you need a vehicle than has space for a motorized wheelchair?"
+        },
+        {
+          "name": "Curb-to-curb",
+          "code": "curb_to_curb",
+          "note": "Do you need delivery to the curb in front of your home?"
+        }
+      ]
+    }
 
 ## 21. Update Traveler Profile
 
