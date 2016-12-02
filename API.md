@@ -1398,3 +1398,47 @@ Get the 4 most recently used places for a logged in user.
 
 An array of the 20 most recent places.
 
+## 30. Sign Up
+
+### Description
+
+Create a new user.
+
+### URL
+    
+    POST /api/v1/sign_up 
+
+### Request
+
+**Include the following Parameters**	
+
+* first_name
+* last_name
+* email 
+* password
+* password_confirmation
+
+**Example**
+
+    {
+      "email": "gpburdell@camsys.com",
+      "password": "welcome1",
+      "password_confirmation": "welcome1",
+      "first_name": "George",
+      "last_name": "Burdell"
+    }
+
+### Results
+
+**Success**
+
+* email address _string_
+* authentication_token _string_
+
+Email address and an authentication token.  The Authentication token must be passed in all future API requests.
+
+    {"email":"dedwards@camsys.com","authentication_token":"vEUuxxx5zH9Z1wgZQ7PU"}
+
+**Failure**
+
+An error message explaining why the user creation failed.
