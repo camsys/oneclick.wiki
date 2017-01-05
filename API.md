@@ -1442,3 +1442,42 @@ Email address and an authentication token.  The Authentication token must be pas
 **Failure**
 
 An error message explaining why the user creation failed.
+
+31. User Lookup
+
+### Description
+
+For booking service users that have forgotten their ID, looks up ID by user attributes. Currently only works for Ecolane, and requires last name, last 4 digits of social, and home county.
+
+### URL
+    
+    GET /api/v1/users/lookup 
+
+### Request
+
+**Include the following Parameters in the url**	
+
+* booking_agency _string_
+* county _string_
+* last_name _string_
+* ssn_last_4 _int_ or _string_
+
+**Example**
+
+GET ../api/v1/users/lookup?booking_agency=ecolane&last_name=user&ssn_last_4=1234&county=countyname
+
+### Results
+
+**Success**
+
+* customer_number _string_
+
+Returns the identifying ID number for the user's external booking service account.
+
+{ "customer_number": "79109" }
+
+**Failure**
+
+Will return customer_number: null if there were NO results, or MORE THAN ONE result, or if the booking service call failed for another reason.
+
+Will return an error message if an invalid booking_agency parameter is passed.
