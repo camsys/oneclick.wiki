@@ -1098,7 +1098,8 @@ Supported Attributes
         stretcher: false,
         folding_wheelchair: true
       },
-      "lang":"es"
+      "lang":"es",
+      "preferred_modes", ["mode_paratransit", "mode_transit"]
     }
 
 
