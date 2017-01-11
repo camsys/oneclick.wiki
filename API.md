@@ -1011,6 +1011,7 @@ Get Traveler profile of the currently logged in user. It's currently customized 
 * lang _string_ preferred language of the traveler
 * characteristics _array_ Hash array of answered characteristics questions
 * accommodations _array_ Hash array of answered accommodations questions
+* preferred_modes _array_ Array of modes that the traveler prefers to use.  This can be used to hide certain modes by default.
 
 **Example**
 
