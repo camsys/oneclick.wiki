@@ -1050,6 +1050,10 @@ Get Traveler profile of the currently logged in user. It's currently customized 
           "code": "curb_to_curb",
           "note": "Do you need delivery to the curb in front of your home?"
         }
+      ],
+      "preferred_modes": [
+        "mode_paratransit",
+        "mode_transit"
       ]
     }
 
