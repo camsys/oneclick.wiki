@@ -1449,7 +1449,7 @@ Email address and an authentication token.  The Authentication token must be pas
 
 An error message explaining why the user creation failed.
 
-31. User Lookup
+## 31. User Lookup
 
 ### Description
 
