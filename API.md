@@ -1484,6 +1484,4 @@ Returns the identifying ID number for the user's external booking service accoun
 
 **Failure**
 
-Will return customer_number: null if there were NO results, or MORE THAN ONE result, or if the booking service call failed for another reason.
-
-Will return an error message if an invalid booking_agency parameter is passed.
+Will return ERROR: 404, error message, and customer_number: null if there were NO results, or MORE THAN ONE result, or if the booking service call failed for another reason. Will return an error message if an invalid booking_agency parameter is passed.
