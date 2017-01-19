@@ -337,7 +337,8 @@ Each Itinerary object contains the following:
 * wait_time _int_ Time spent waiting in seconds
 * walk_distance _float_ Walk distance in meters
 * transfers _int_ Number of vehicle transfers
-* bookable _boolean_ Is this a bookable trip?
+* bookable _boolean_ Does this service allow online booking through 1-Click?
+* user_registered _boolean_ Does the current user have valid credentials stored to book with this service?
 * start_time _ISO8601_ Trip starting time
 * end_time _ISO8601_  Trip ending time
 * discounts _Array_ This is a json array of potential discounts.  It is used for guest users only.  For guest users who are interested in shared ride trips, a list of potential fares, comments, and funding sources will be returned.  This information is the format: [{"fare"=>2.35, "comment"=>"Senior Citizens", "funding_source"=>"Lottery"}]
