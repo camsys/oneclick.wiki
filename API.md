@@ -1104,6 +1104,10 @@ Supported Attributes
         stretcher: false,
         folding_wheelchair: true
       },
+      "booking":
+      [ 
+        { "service_id": 3, "user_name": "bob@bob.bob", "password": "B0B" }
+      ],
       "lang":"es",
       "preferred_modes", ["mode_paratransit", "mode_transit"]
     }
