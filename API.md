@@ -422,7 +422,7 @@ Book one or more itineraries
 * purpose _int_ (optional: RidePilot only) What is the purpose code for this trip?
 * return_time _iso8601 Time_ (optional) For 1-way trips, providing a return_time will automatically create a round trip and book both parts of the trip.
 
-**Example for Ecolane Parameters**
+**Example with Ecolane Parameters**
 
     {
       "booking_request": [
