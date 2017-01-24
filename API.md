@@ -417,8 +417,9 @@ Book one or more itineraries
 * companions _int_ (optional) How many companions are traveling with you?
 * other_passengers _int_ (optional) How many other passengers are traveling with you?
 * comments _string_ (optional) Leave comments for the driver.
+* return_time _iso8601 Time_ (optional) For 1-way trips, providing a return_time will automatically create a round trip and book both parts of the trip.
 
-**Example**
+**Example for Ecolane Parameters**
 
     {
       "booking_request": [
@@ -436,6 +437,20 @@ Book one or more itineraries
           "note": "I'm in door #3.",
         }   
       ]
+    }
+
+**Example for Ecolane Parameters**
+
+    {
+      "booking_request": [
+        {
+          "itinerary_id": "44413",
+          "guests": 1,
+          "purpose": 1,
+          "attendants": 0,
+          "return_time": "2017-01-25T18:07:12+00:00"
+        }
+     ] 
     }
 
 ### Results
