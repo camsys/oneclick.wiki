@@ -412,11 +412,14 @@ Book one or more itineraries
 **Include the following Parameters in the request**	
 
 * itinerary_id _int_
-* assistant _boolean_ (optional) Are you traveling with a certified assistant?
-* children _int_ (optional) How many children are traveling with you?
-* companions _int_ (optional) How many companions are traveling with you?
-* other_passengers _int_ (optional) How many other passengers are traveling with you?
-* comments _string_ (optional) Leave comments for the driver.
+* assistant _boolean_ (optional: Ecolane only) Are you traveling with a certified assistant?
+* children _int_ (optional: Ecolane only) How many children are traveling with you?
+* companions _int_ (optional: Ecolane Only) How many companions are traveling with you?
+* other_passengers _int_ (optional: Ecolane Only) How many other passengers are traveling with you?
+* comments _string_ (optional: Ecolane Only) Leave comments for the driver.
+* guests _int_ (optional: RidePilot only) How many guests are traveling with you?
+* attendants _int_ (optional: RidePilot only) How many attendants are traveling with you?
+* purpose _int_ (optional: RidePilot only) What is the purpose code for this trip?
 * return_time _iso8601 Time_ (optional) For 1-way trips, providing a return_time will automatically create a round trip and book both parts of the trip.
 
 **Example for Ecolane Parameters**
@@ -439,7 +442,7 @@ Book one or more itineraries
       ]
     }
 
-**Example for Ecolane Parameters**
+**Example with RidePilot Parameters**
 
     {
       "booking_request": [
