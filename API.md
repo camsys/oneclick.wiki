@@ -1117,6 +1117,9 @@ Supported Attributes
 
 * result _boolean_ Did the update complete successfully? 
 * message _string_
+* booking["result"] _boolean_ If booking profile info was passed, did it all authenticate successfully?
+* booking["message"] _string_ Message describing the outcome of booking info authentication.
+
 
 ## 22. Get Future Trips
 
