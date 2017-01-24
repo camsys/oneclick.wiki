@@ -1115,7 +1115,7 @@ Supported Attributes
 
 ### Results
 
-* result _boolean_ Did the update complete successfully? 
+* will return status code 200 if user info was updated successfully, 400 if not
 * message _string_
 * booking["result"] _boolean_ If booking profile info was passed, did it all authenticate successfully?
 * booking["message"] _string_ Message describing the outcome of booking info authentication.
