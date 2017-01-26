@@ -1492,11 +1492,12 @@ For booking service users that have forgotten their ID, looks up ID by user attr
 * booking_agency _string_
 * county _string_
 * last_name _string_
-* ssn_last_4 _int_ or _string_
+* date_of_birth _string_ (format: YYYY-MM-DD) [OPTIONAL]
+* ssn_last_4 _int_ or _string_ [OPTIONAL]
 
 **Example**
 
-GET ../api/v1/users/lookup?booking_agency=ecolane&last_name=user&ssn_last_4=1234&county=countyname
+GET ../api/v1/users/lookup?booking_agency=ecolane&last_name=user&date_of_birth=1950-05-30&county=countyname
 
 ### Results
 
@@ -1504,7 +1505,7 @@ GET ../api/v1/users/lookup?booking_agency=ecolane&last_name=user&ssn_last_4=1234
 
 * customer_number _string_
 
-Returns the identifying ID number for the user's external booking service account.
+Returns the identifying ID number for the user's external booking service account. You may query using date_of_birth, ssn_last_4, or both.
 
 { "customer_number": "79109" }
 
