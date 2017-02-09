@@ -1,6 +1,6 @@
 # QA Release Process
 
-Code freeze is COB on the second Tuesday of each sprint. At this point develop is branched into an isolated release branch.  For example, if we are preparing to release version 1.8.1, create a release branch called 1.8.1.
+Code freeze is COB on the second Friday of each sprint. At this point develop is branched into an isolated release branch.  For example, if we are preparing to release version 1.8.1, create a release branch called 1.8.1.
 
 All example below assume a release called v1.8.1 being pushed to a heroku server called oneclick-pa-qa.
 
