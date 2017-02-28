@@ -1096,6 +1096,8 @@ Update Traveler profile of the currently logged in user. It's currently customiz
 * accommodations _json_ Contains updated accommodations question.
 * password _string_ Updated Password
 * password_confirmation _string_ Confirm your password
+* lang _string_ Preferred language
+* preferred_modes _array_ Array of preferred modes
 
 Supported Attributes
 * first_name _string_
