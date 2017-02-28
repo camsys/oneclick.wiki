@@ -1094,6 +1094,8 @@ Update Traveler profile of the currently logged in user. It's currently customiz
 * attributes _json_ Contain attributes to be updated.
 * characteristics _json_ Contains updated characteristics questions.
 * accommodations _json_ Contains updated accommodations question.
+* password _string_ Updated Password
+* password_confirmation _string_ Confirm your password
 
 Supported Attributes
 * first_name _string_
