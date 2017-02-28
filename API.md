@@ -1512,3 +1512,35 @@ Returns the identifying ID number for the user's external booking service accoun
 **Failure**
 
 Will return ERROR: 404 and a message if there were NO results, or MORE THAN ONE result, or if an invalid booking_agency parameter was passed.
+
+## 32. Update Password
+
+### Description
+
+Update Traveler Password
+
+### URL
+
+    POST api/v1/users/password
+
+### Request
+
+**Include the following Parameters in the request**	
+
+* password _string_ 
+* password_confirmation _json_ 
+
+
+
+**Example**
+
+    {
+      "password": "welcome1",
+      "password_confirmation": "welcome1"
+    }
+    
+
+### Results
+
+* will return status code 200 if the password updated successfully, 406 if not
+
