@@ -1528,7 +1528,7 @@ Update Traveler Password
 **Include the following Parameters in the request**	
 
 * password _string_ 
-* password_confirmation _json_ 
+* password_confirmation _string_ 
 
 
 
