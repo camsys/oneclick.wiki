@@ -1207,7 +1207,6 @@ Get past trips for a traveler. This only checks trips that occurred in the past 
 **Include the following Parameters in the request**	
 
 * max_results _int_ (optional) the maximum number of trips to return.  The default is 10
-* end_time _iso8601 time_ (optional) only show trips that occur before this time
 
 ### Results
 
