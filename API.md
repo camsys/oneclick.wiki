@@ -1614,7 +1614,7 @@ Reset a user's password from a password reset token.
 
 ### URL
 
-    localhost:3000/api/v1/users/reset
+    POST /api/v1/users/reset
 
 ### Request
 
