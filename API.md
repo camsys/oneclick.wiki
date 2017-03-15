@@ -1586,7 +1586,7 @@ Send an email to the user with password reset instructions
 
 ### URL
 
-    localhost:3000/api/v1/users/request_reset_password
+    localhost:3000/api/v1/users/request_reset
 
 ### Request
 
